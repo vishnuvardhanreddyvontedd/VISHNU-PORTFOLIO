@@ -1,104 +1,45 @@
-import Navbar from "../components/navigation";
-import Footer from "../components/footer";
-import SectionTitle from "../components/sectiontitle";
-import PageWrapper from "../components/pagewrapper";
-import { FaGithub, FaLinkedin, FaEnvelope, FaInstagram, FaTwitter } from "react-icons/fa";
+import type { Metadata } from "next";
+import { ArrowUpRight, Github, Linkedin, Mail, MapPin, Phone } from "lucide-react";
+import { profile } from "../data";
 
+export const metadata: Metadata = {
+  title: "Contact",
+  description: "Contact Vishnu Vardhan Reddy for full stack, Flutter, React, and Next.js development opportunities.",
+};
 
 export default function ContactPage() {
   return (
     <>
-      <Navbar/>
-      <PageWrapper>
-      <main className="pt-32 pb-24">
-        <div className="max-w-8xl mx-auto px-80">
-       
-                  <SectionTitle title="Contact" />
-                 
-        
-                  <div className="mt-8 space-y-5">
-                    <p className="text-white leading-relaxed">
-                      Interested in collaborating or discussing opportunities?
-                      Feel free to reach out.
-                    </p>
-        
-                    <a
-                href="https://mail.google.com/mail/?view=cm&fs=1&to=vishnuvonteddu@gmail.com"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="inline-block px-6 py-3 bg-amber-50 text-black rounded-md transition duration-300 hover:bg-gray-800 hover:text-white"
-                >
-                Email Me
-                </a>
-
-                  </div>
-                  </div>
-                  <div className="flex justify-center gap-15 mt-10 text-white">
-        <div className="mt-4 space-y-4">
-                    <p className="text-white leading-relaxed">
-                      You can also contact me via...
-                    </p>
+      <section className="page-hero contact-hero">
+        <div className="shell narrow">
+          <span className="kicker">Contact</span>
+          <h1>Let&apos;s make the next thing <span className="serif-accent">worth using.</span></h1>
+          <p>I am open to full-time opportunities and thoughtful product collaborations across mobile and web.</p>
         </div>
-                
+      </section>
+
+      <section className="section contact-section">
+        <div className="shell contact-grid">
+          <div className="contact-primary">
+            <span className="kicker">Best way to reach me</span>
+            <a href={`mailto:${profile.email}`} className="email-link">{profile.email} <ArrowUpRight /></a>
+            <p>Send a little context about the role, product, or problem. I will get back to you as soon as I can.</p>
+          </div>
+          <div className="contact-details">
+            <a href={`mailto:${profile.email}`}><Mail size={20} /><span>Email<strong>{profile.email}</strong></span></a>
+            <a href={`tel:${profile.phone.replace(/\s/g, "")}`}><Phone size={20} /><span>Phone<strong>{profile.phone}</strong></span></a>
+            <div><MapPin size={20} /><span>Location<strong>{profile.location}</strong></span></div>
+          </div>
         </div>
-      </main>
-      </PageWrapper>
-      <div className="flex justify-center gap-10 mt-10 text-white">
-        <div className="mt-4 space-y-4">
-                    <p className="text-white leading-relaxed">
-                      
-                    </p>
+      </section>
+
+      <section className="section section-tinted">
+        <div className="shell social-cards">
+          <a href={profile.linkedin} target="_blank"><Linkedin /><span>LinkedIn<small>Professional profile</small></span><ArrowUpRight /></a>
+          <a href={profile.github} target="_blank"><Github /><span>GitHub<small>Code and projects</small></span><ArrowUpRight /></a>
+          <a href="/resume.pdf" target="_blank"><span className="resume-icon">CV</span><span>Resume<small>View the full PDF</small></span><ArrowUpRight /></a>
         </div>
-        
-
-  <a
-    href="https://github.com/yourusername"
-    target="_blank"
-    rel="noopener noreferrer"
-    className="hover:scale-110 transition duration-300"
-  >
-    <FaGithub size={30} />
-  </a>
-
-  <a
-    href="https://www.linkedin.com/in/v-vishnu-vardhan-reddy"
-    target="_blank"
-    rel="noopener noreferrer"
-    className="hover:scale-110 transition duration-300"
-  >
-    <FaLinkedin size={30} />
-  </a>
-
-  <a
-    href="https://mail.google.com/mail/?view=cm&fs=1&to=vishnuvonteddu@gmail.com"
-    className="hover:scale-110 transition duration-300"
-  >
-    <FaEnvelope size={30} />
-  </a>
-
-  <a
-    href="https://x.com/is_vishnu27122"
-    target="_blank"
-    rel="noopener noreferrer"
-    className="hover:scale-110 transition duration-300"
-  >
-    <FaTwitter size={30} />
-  </a>
-
-  <a
-    href="https://instagram.com/_._mr.mango_01"
-    target="_blank"
-    rel="noopener noreferrer"
-    className="hover:scale-110 transition duration-300"
-  >
-    <FaInstagram size={30} />
-  </a>
-
-</div>
-
-      
-      <Footer/>
-     
-     </>
+      </section>
+    </>
   );
 }

@@ -2,54 +2,50 @@
 
 import Link from "next/link";
 import { usePathname } from "next/navigation";
+import { ArrowUpRight, Menu } from "lucide-react";
+
+const links = [
+  { href: "/", label: "Home" },
+  { href: "/about", label: "About" },
+  { href: "/experience", label: "Experience" },
+  { href: "/projects", label: "Projects" },
+  { href: "/contact", label: "Contact" },
+];
 
 export default function Navbar() {
   const pathname = usePathname();
 
-  const linkStyle = (path: string) =>
-    `relative text-base font-semibold tracking-wide group transition-all duration-300
-     ${
-       pathname === path
-         ? "text-black"
-         : "text-gray-600 hover:text-black"
-     }`;
-
   return (
-    <nav className="fixed w-full bg-white shadow-md z-50">
-      <div className="max-w-6xl mx-auto flex justify-between items-center px-6 py-4">
-
-        {/* Brand */}
-        <Link
-          href="/"
-          className="relative text-2xl md:text-3xl font-bold tracking-wide text-black group transition-all duration-300 hover:tracking-wider"
-        >
-          Vishnu's Portfolio
-          <span className="absolute left-0 -bottom-1 h-0.5 w-0 bg-black transition-all duration-500 ease-out group-hover:w-full"></span>
+    <header className="site-header">
+      <div className="shell nav-wrap">
+        <Link href="/" className="brand" aria-label="Vishnu portfolio home">
+          <span className="brand-mark">VV</span>
+          <span>
+            Vishnu Vardhan
+            <small>Full Stack Developer</small>
+          </span>
         </Link>
 
-        {/* Nav Links */}
-        <div className="flex gap-8">
-          <Link href="/home"className={linkStyle("/home")}>
-            Home
-            <span className="absolute left-0 -bottom-1 h-0.5 w-0 bg-black transition-all duration-500 ease-out group-hover:w-full"></span>
-          </Link>
+        <nav className="desktop-nav" aria-label="Primary navigation">
+          {links.map((link) => (
+            <Link key={link.href} href={link.href} className={pathname === link.href ? "nav-link active" : "nav-link"}>
+              {link.label}
+            </Link>
+          ))}
+        </nav>
 
-          <Link href="/about" className={linkStyle("/about")}>
-            About
-            <span className="absolute left-0 -bottom-1 h-0.5 w-0 bg-black transition-all duration-500 ease-out group-hover:w-full"></span>
-          </Link>
+        <a className="nav-cta" href="/resume.pdf" target="_blank">
+          Resume <ArrowUpRight size={16} />
+        </a>
 
-          <Link href="/projects" className={linkStyle("/projects")}>
-            Projects
-            <span className="absolute left-0 -bottom-1 h-0.5 w-0 bg-black transition-all duration-500 ease-out group-hover:w-full"></span>
-          </Link>
-
-          <Link href="/contact" className={linkStyle("/contact")}>
-            Contact
-            <span className="absolute left-0 -bottom-1 h-0.5 w-0 bg-black transition-all duration-500 ease-out group-hover:w-full"></span>
-          </Link>
-        </div>
+        <details className="mobile-menu">
+          <summary aria-label="Open navigation"><Menu size={22} /></summary>
+          <nav>
+            {links.map((link) => <Link key={link.href} href={link.href}>{link.label}</Link>)}
+            <a href="/resume.pdf" target="_blank">View resume</a>
+          </nav>
+        </details>
       </div>
-    </nav>
+    </header>
   );
 }
