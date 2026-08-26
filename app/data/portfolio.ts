@@ -1,13 +1,13 @@
 export const skills = [
   "Next.js", "React", "TypeScript", "Flutter", "Dart", "JavaScript",
-  "Tailwind CSS", "Firebase", "Supabase", "Prisma ORM", "PostgreSQL",
-  "MySQL", "REST APIs", "Git", "Responsive Design",
+  "Tailwind CSS", "Node.js", "Express.js", "Firebase", "Supabase",
+  "Prisma ORM", "PostgreSQL", "MySQL", "REST APIs", "Git", "Responsive Design",
 ];
 
 export const skillGroups = [
-  { title: "Mobile & frontend", items: ["Flutter", "Dart", "React", "Next.js", "TypeScript", "JavaScript", "HTML5", "CSS3", "Tailwind CSS"] },
-  { title: "Backend & data", items: ["Firebase Auth", "Firestore", "Firebase Storage", "Supabase", "Prisma ORM", "REST APIs", "PostgreSQL", "MySQL"] },
-  { title: "Architecture & practice", items: ["Role-Based Access Control", "Session Auth", "Real-time Sync", "Responsive Design", "Git & GitHub", "Testing & QA"] },
+  { title: "Mobile & frontend", items: ["Flutter", "Dart", "React.js", "Next.js", "TypeScript", "JavaScript (ES6+)", "HTML5", "CSS3", "Tailwind CSS"] },
+  { title: "Backend & data", items: ["Node.js", "Express.js", "Firebase", "Supabase", "Prisma ORM", "REST APIs", "PostgreSQL", "MySQL"] },
+  { title: "Architecture & practice", items: ["Role-Based Access Control", "Responsive Web Design", "Git & GitHub", "VS Code", "Chrome DevTools", "Testing & QA"] },
 ];
 
 export const projects = [

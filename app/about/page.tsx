@@ -1,4 +1,6 @@
 import type { Metadata } from "next";
+import Link from "next/link";
+import { ArrowLeft } from "../components/icons";
 import { SkillsExplorer } from "./skills-explorer";
 
 export const metadata: Metadata = {
@@ -10,6 +12,7 @@ export default function AboutPage() {
   return (
     <>
       <section className="page-hero shell">
+        <Link className="text-link page-back-link" href="/"><ArrowLeft /> Back home</Link>
         <p className="kicker">About me</p>
         <div className="page-hero-grid">
           <h1 className="page-title">Curious by nature.<br />Practical by design.</h1>
@@ -35,7 +38,7 @@ export default function AboutPage() {
             </article>
             <article className="detail-card">
               <h3>Education</h3>
-              <p>B.Tech in Computer Science & Engineering, Bheema Institute of Technology & Science, 2022–2026. CGPA: 7.5</p>
+              <p>B.Tech in Computer Science & Engineering, Bheema Institute of Technology & Science, Adoni, 2022–2026. GPA: 7.5</p>
             </article>
             <article className="detail-card">
               <h3>Current focus</h3>

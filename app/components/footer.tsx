@@ -7,7 +7,7 @@ export function Footer() {
       <div className="shell">
         <div className="footer-main">
           <h2>Have a product in mind? <em>Let&apos;s build it.</em></h2>
-          <Link className="button" style={{ background: "white", color: "#171714" }} href="/contact">
+          <Link className="button button-primary" href="/contact">
             Start a conversation <ArrowUpRight />
           </Link>
         </div>

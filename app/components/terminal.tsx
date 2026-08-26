@@ -154,7 +154,7 @@ export function Terminal() {
               <span style={{ fontSize: "11px", color: "#72727a", fontFamily: "var(--font-mono)" }}>Full Stack Developer</span>
             </div>
             <p style={{ color: "#e4e4e7", margin: "0 0 10px 0", fontSize: "13px" }}>
-              Full Stack Developer | B.Tech CSE (2026, CGPA 7.5) with 8 months of production experience building web and mobile applications at Siris Apps.
+              Full Stack Developer | B.Tech CSE (2026, GPA 7.5) with 8 months of production experience building web and mobile applications at Siris Apps.
             </p>
             <div style={{ display: "grid", gridTemplateColumns: "1fr 1fr", gap: "8px", fontSize: "12px" }}>
               <div style={{ background: "#1c1c22", padding: "6px 10px", borderRadius: "4px" }}>
@@ -175,7 +175,7 @@ export function Terminal() {
             <div style={{ display: "flex", flexDirection: "column", gap: "10px" }}>
               {[
                 { title: "Frontend & Mobile", items: ["Flutter", "Dart", "React", "Next.js", "TypeScript", "Tailwind CSS"], color: "#38bdf8" },
-                { title: "Backend & Services", items: ["Firebase Auth/DB/Storage", "Supabase", "Prisma ORM", "REST APIs"], color: "#a78bfa" },
+                { title: "Backend & Services", items: ["Node.js", "Express.js", "Firebase Auth/DB/Storage", "Supabase", "Prisma ORM", "REST APIs"], color: "#a78bfa" },
                 { title: "Databases & Security", items: ["PostgreSQL", "MySQL", "RBAC", "Session Tokens", "SHA-256"], color: "#34d399" },
               ].map((grp) => (
                 <div key={grp.title}>
@@ -246,7 +246,7 @@ export function Terminal() {
       case "secret":
         return (
           <div style={{ padding: "12px", background: "rgba(39, 201, 63, 0.05)", borderRadius: "8px", border: "1px solid #27c93f", color: "#a8ffb2" }}>
-            🎉 <strong>Secret Unlocked!</strong> Vishnu is actively seeking full-time opportunities starting July 2026. He is a fantastic team player, highly specialized, and is ready to make a huge impact. Hire him! 🚀
+            🎉 <strong>Secret Unlocked!</strong> Vishnu is open to full-time opportunities and enjoys building reliable, user-focused products with thoughtful teams.
           </div>
         );
       case "error":

@@ -19,19 +19,19 @@ export default function ExperiencePage() {
         <article className="timeline-card">
           <div className="timeline-marker" />
           <div className="timeline-meta">
-            <strong>Jan 2024 — Present</strong>
-            <span>Hyderabad, India</span>
+            <strong>Aug 2025 — May 2026</strong>
+            <span>Galiveedu, India</span>
           </div>
           <div className="timeline-content">
             <h2>Full Stack Developer</h2>
             <h3>Siris Apps</h3>
             <ul>
-              <li>Built robust authentication, onboarding, slot-locking booking workflows, and QR-based ticket generation across four production applications (Campout, GateFlow, Kidjar).</li>
-              <li>Engineered multi-tenant access control for Admin, Staff, Student, and Security roles using SHA-256 session tokens and organization-scoped signup flow.</li>
-              <li>Implemented transaction-safe concurrent slot-locking via Firestore transactions and real-time data synchronization using onSnapshot() and Supabase PostgreSQL with RLS policies.</li>
-              <li>Integrated geolocation and Maps APIs to achieve location-aware campsite discovery and navigation features.</li>
-              <li>Translated designs from Figma into pixel-perfect, highly responsive interfaces using Flutter widgets and React/Tailwind CSS components.</li>
-              <li>Conducted systematic testing, QA, and bug triage; actively participated in sprint planning and product roadmap sessions.</li>
+              <li>Built authentication, onboarding, booking, and QR ticket generation features across four production applications, including Campout, GateFlow, and Kidjar.</li>
+              <li>Developed responsive interfaces from Figma designs using React.js, Next.js, Flutter, and Tailwind CSS.</li>
+              <li>Implemented single-slot booking protection and real-time updates with PostgreSQL and Supabase.</li>
+              <li>Built secure, organization-scoped GateFlow access for Admin, Staff, Student, and Security roles.</li>
+              <li>Integrated location and Maps features into Campout for campsite discovery and navigation.</li>
+              <li>Conducted feature and regression testing, resolved bugs, and contributed to sprint planning and product discussions.</li>
             </ul>
           </div>
         </article>
@@ -43,7 +43,7 @@ export default function ExperiencePage() {
           </div>
           <div className="timeline-content">
             <h2>B.Tech in Computer Science & Engineering</h2>
-            <h3>Bheema Institute of Technology & Science · CGPA 7.5</h3>
+            <h3>Bheema Institute of Technology & Science, Adoni · GPA 7.5</h3>
             <p className="section-copy">
               Built a strong foundation in software engineering principles, relational databases, web development technologies, and analytics while applying those skills directly in real-world production environments.
             </p>
